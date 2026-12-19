@@ -1,5 +1,5 @@
 {
-  "version": "1.9.160",
-  "notes": "Lista obecności – PLAN: liczba u góry = w pracy, pusto u góry = PWS",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.160/KPB-Instalator-1.9.160.exe"
+  "version": "1.9.161",
+  "notes": "Czas służby: pliki Excela na każdy rok; Raporty: data w nagłówku",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.161/KPB-Instalator-1.9.161.exe"
 }
