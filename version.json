@@ -1,5 +1,5 @@
 {
-  "version": "1.9.165",
-  "notes": "Plan doskonalenia: w oknie Wyrównaj godziny sam wybierasz, które tematy usunąć, a które dodać, a tabela od razu się przelicza. Wydruk planu na cały rok dla jednej zmiany albo wszystkich.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.165/KPB-Instalator-1.9.165.exe"
+  "version": "1.9.166",
+  "notes": "Plan doskonalenia: zamiast czterech zakładek trzy kroki po kolei: Tematy, Ramowy plan i godziny, Kalendarz. Wyrównaj godziny jest w kroku 2, a układanie planu i druk w kroku 3.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.166/KPB-Instalator-1.9.166.exe"
 }
