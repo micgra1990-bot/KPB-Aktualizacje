@@ -1,5 +1,5 @@
 {
-  "version": "1.9.166",
-  "notes": "Plan doskonalenia: zamiast czterech zakładek trzy kroki po kolei: Tematy, Ramowy plan i godziny, Kalendarz. Wyrównaj godziny jest w kroku 2, a układanie planu i druk w kroku 3.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.166/KPB-Instalator-1.9.166.exe"
+  "version": "1.9.167",
+  "notes": "Plan doskonalenia: tematy w kalendarzu miesiąca zamieniasz, przeciągając je myszką na inny dzień tej samej zmiany, także do innego miesiąca. Można przenieść temat u jednej zmiany albo u trzech naraz, a pomyłkę cofa przycisk Cofnij.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.167/KPB-Instalator-1.9.167.exe"
 }
