@@ -1,5 +1,5 @@
 {
-  "version": "1.9.168",
-  "notes": "Plan doskonalenia: inspekcje gotowości operacyjnej od poniedziałku do środy, czwartek i piątek tylko w ostateczności, nigdy w weekend.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.168/KPB-Instalator-1.9.168.exe"
+  "version": "1.9.169",
+  "notes": "Grafik dyżurów domowych: widać, która zmiana wgrała listę obecności na wybrany miesiąc. Przy braku listy program pyta przed ułożeniem grafiku.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.169/KPB-Instalator-1.9.169.exe"
 }
