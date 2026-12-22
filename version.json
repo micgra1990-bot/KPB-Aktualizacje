@@ -1,5 +1,5 @@
 {
-  "version": "1.9.163",
-  "notes": "Wydanie 1.9.163",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.163/KPB-Instalator-1.9.163.exe"
+  "version": "1.9.165",
+  "notes": "Plan doskonalenia: w oknie Wyrównaj godziny sam wybierasz, które tematy usunąć, a które dodać, a tabela od razu się przelicza. Wydruk planu na cały rok dla jednej zmiany albo wszystkich.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.165/KPB-Instalator-1.9.165.exe"
 }
