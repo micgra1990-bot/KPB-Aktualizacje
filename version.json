@@ -1,5 +1,5 @@
 {
-  "version": "1.9.175",
-  "notes": "Lista obecności: gdy ktoś ma w bazie inną zmianę, program pyta, czy go przenieść i od kiedy. Grafik dyżurów domowych sprawdza to przed ułożeniem.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.175/KPB-Instalator-1.9.175.exe"
+  "version": "1.9.176",
+  "notes": "Nowy rozkaz: na listach podoficera i strażaka dyżurnego tylko osoby będące na służbie.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.176/KPB-Instalator-1.9.176.exe"
 }
