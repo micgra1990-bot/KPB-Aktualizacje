@@ -1,5 +1,5 @@
 {
-  "version": "1.9.170",
-  "notes": "Nowy kafelek „Wyjazdy do 0,5%”: wczytujesz raport wyjazdów z SWD i masz gotową roczną kartę ewidencji do druku albo do Excela. Program liczy zaliczone dni i pokazuje, czy rok jest zaliczony.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.170/KPB-Instalator-1.9.170.exe"
+  "version": "1.9.171",
+  "notes": "Pkt 4.1: w niedziele i święta można kliknąć „Zajęcia Sportowe” i „Dodaj temat ręcznie”.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.171/KPB-Instalator-1.9.171.exe"
 }
