@@ -1,5 +1,5 @@
 {
-  "version": "1.9.172",
-  "notes": "Wyjazdy do 0,5%: druk i zapis do Excela działają od razu po wpisaniu daty, funkcja jest czytana z raportu SWD, a w oknie jest instrukcja pobierania raportu.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.172/KPB-Instalator-1.9.172.exe"
+  "version": "1.9.173",
+  "notes": "Grafik dyżurów domowych: D-ca Jednostki może wgrać listę obecności za każdą zmianę",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.173/KPB-Instalator-1.9.173.exe"
 }
