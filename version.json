@@ -1,5 +1,5 @@
 {
-  "version": "1.9.173",
-  "notes": "Grafik dyżurów domowych: D-ca Jednostki może wgrać listę obecności za każdą zmianę",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.173/KPB-Instalator-1.9.173.exe"
+  "version": "1.9.174",
+  "notes": "Baza strażaków: D-ca Jednostki może przenieść strażaka na inną zmianę (I, II albo III).",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.174/KPB-Instalator-1.9.174.exe"
 }
