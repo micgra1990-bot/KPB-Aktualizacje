@@ -1,5 +1,5 @@
 {
-  "version": "1.9.177",
-  "notes": "Wyjazdy do 0,5%: akta strażaków, liczy się doba od 0:00 do 24:00, 7 kolumn z SWD",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.177/KPB-Instalator-1.9.177.exe"
+  "version": "1.9.178",
+  "notes": "Akta 0,5%: dopisywanie starych lat z kart papierowych i usuwanie karty",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.178/KPB-Instalator-1.9.178.exe"
 }
