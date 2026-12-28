@@ -1,5 +1,5 @@
 {
-  "version": "1.9.180",
-  "notes": "Listy obecności: przy literówce w nazwisku program pyta, czy to ta sama osoba, zamiast ją pominąć. Osoby pominięte wcześniej są sprawdzane jeszcze raz.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.180/KPB-Instalator-1.9.180.exe"
+  "version": "1.9.181",
+  "notes": "Grafik dyżurów domowych: losowani są tylko ludzie z list obecności na dany miesiąc. Naprawiony odczyt drugiej strony listy obecności (numery od 11 w górę).",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.181/KPB-Instalator-1.9.181.exe"
 }
