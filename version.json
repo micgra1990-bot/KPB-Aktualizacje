@@ -1,5 +1,5 @@
 {
-  "version": "1.9.179",
-  "notes": "Grafik dyżurów domowych: soboty lekko szare, niedziele i święta mocniej szare (ekran i wydruk). Przed losowaniem widać, kogo program nie losuje i dlaczego, a odznaczenia zapamiętują się na dany miesiąc.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.179/KPB-Instalator-1.9.179.exe"
+  "version": "1.9.180",
+  "notes": "Listy obecności: przy literówce w nazwisku program pyta, czy to ta sama osoba, zamiast ją pominąć. Osoby pominięte wcześniej są sprawdzane jeszcze raz.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.180/KPB-Instalator-1.9.180.exe"
 }
