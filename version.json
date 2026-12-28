@@ -1,5 +1,5 @@
 {
-  "version": "1.9.178",
-  "notes": "Akta 0,5%: dopisywanie starych lat z kart papierowych i usuwanie karty",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.178/KPB-Instalator-1.9.178.exe"
+  "version": "1.9.179",
+  "notes": "Grafik dyżurów domowych: soboty lekko szare, niedziele i święta mocniej szare (ekran i wydruk). Przed losowaniem widać, kogo program nie losuje i dlaczego, a odznaczenia zapamiętują się na dany miesiąc.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.179/KPB-Instalator-1.9.179.exe"
 }
