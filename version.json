@@ -1,5 +1,5 @@
 {
-  "version": "1.9.183",
-  "notes": "Wydruk grafiku dyżurów domowych: pod „ZATWIERDZAM:” jest miejsce na podpis i pieczątkę.",
-  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.183/KPB-Instalator-1.9.183.exe"
+  "version": "1.9.184",
+  "notes": "Dyżury domowe i Plan doskonalenia: źródło danych do rozkazu można wybrać raz, na stałe.",
+  "downloadUrl": "https://github.com/micgra1990-bot/KPB-Aktualizacje/releases/download/v1.9.184/KPB-Instalator-1.9.184.exe"
 }
